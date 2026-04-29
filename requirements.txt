@@ -1,0 +1,12 @@
+torch
+torchvision
+efficientnet-pytorch
+streamlit
+Pillow
+opencv-python
+numpy
+scipy
+scikit-learn
+reportlab
+tqdm
+timm

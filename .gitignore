@@ -1,0 +1,43 @@
+# datasets
+dataset/
+datasets/
+final_dataset/
+raw_data/
+train_data/
+val_data/
+
+# outputs/reports/uploads
+outputs/
+reports/
+uploads/
+static/uploads/
+
+# model files
+*.pth
+*.pt
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.onnx
+
+# virtual env / secrets
+venv/
+.venv/
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# media / archives
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+
+# TruFor internal git folder
+TruFor/.git/
